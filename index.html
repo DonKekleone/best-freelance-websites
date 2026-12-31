@@ -45,12 +45,15 @@
   <div class="wrap nav">
     <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><img src="assets/websites-mark.svg" width="32" height="32" alt=""></span><span>Best Freelance Websites</span></a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="./" aria-current="page">Home</a></li>
-        <li><a href="./#guides">Guides</a></li>
-        <li><a href="about">About</a></li>
-        <li><a href="affiliate-disclosure">Disclosure</a></li>
-        <li><a href="privacy">Privacy</a></li>
+        <li><a href="#hire">Hire by role</a></li>
+        <li><a href="#costs">Costs</a></li>
+        <li><a href="#templates">Templates</a></li>
+        <li><a href="./about">About</a></li>
+        <li><a href="./affiliate-disclosure">Disclosure</a></li>
+        <li><a href="./privacy">Privacy</a></li>
       </ul>
     </nav>
   </div>
@@ -70,6 +73,46 @@
     </picture>
   </section>
   <section class="wrap" id="guides">
+    <nav class="cat-index" aria-label="Browse guides by category">
+      <section id="hire" aria-labelledby="hire-heading">
+        <h3 id="hire-heading">Hire by role</h3>
+        <ul>
+          <li><a href="articles/hire-logo-designer">Logo designer</a></li>
+          <li><a href="articles/hire-graphic-designer">Graphic designer</a></li>
+          <li><a href="articles/hire-ui-ux-designer">UI/UX designer</a></li>
+          <li><a href="articles/hire-illustrator">Illustrator</a></li>
+          <li><a href="articles/hire-web-developer">Web developer</a></li>
+          <li><a href="articles/hire-video-editor">Video editor</a></li>
+          <li><a href="articles/hire-copywriter">Copywriter</a></li>
+          <li><a href="articles/hire-translator">Translator</a></li>
+          <li><a href="articles/hire-seo-specialist">SEO specialist</a></li>
+          <li><a href="articles/hire-social-media-manager">Social media manager</a></li>
+          <li><a href="articles/hire-twitter-x-marketer">X (Twitter) marketer</a></li>
+          <li><a href="articles/hire-virtual-assistant">Virtual assistant</a></li>
+          <li><a href="articles/hire-bookkeeper">Bookkeeper</a></li>
+        </ul>
+      </section>
+      <section id="costs" aria-labelledby="costs-heading">
+        <h3 id="costs-heading">Costs</h3>
+        <ul>
+          <li><a href="articles/web-developer-cost">Web developer cost</a></li>
+          <li><a href="articles/graphic-designer-cost">Graphic designer cost</a></li>
+          <li><a href="articles/logo-designer-cost">Logo designer cost</a></li>
+          <li><a href="articles/ui-ux-designer-cost">UI/UX designer cost</a></li>
+          <li><a href="articles/copywriter-cost">Copywriter cost</a></li>
+          <li><a href="articles/video-editor-cost">Video editor cost</a></li>
+          <li><a href="articles/virtual-assistant-cost">Virtual assistant cost</a></li>
+        </ul>
+      </section>
+      <section id="templates" aria-labelledby="templates-heading">
+        <h3 id="templates-heading">Templates &amp; checklists</h3>
+        <ul>
+          <li><a href="articles/hiring-brief-template">Freelance hiring brief template</a></li>
+          <li><a href="articles/freelance-contract-checklist">Freelance contract checklist</a></li>
+          <li><a href="https://freelancehiringhub.com/templates/" rel="noopener">More hiring templates on Freelance Hiring Hub</a></li>
+        </ul>
+      </section>
+    </nav>
     <h2>Start here</h2>
     <div class="grid">
       <article class="card">
@@ -227,5 +270,6 @@
     </div>
   </div>
 </footer>
+<script defer src="./js/site.js"></script>
 </body>
 </html>
