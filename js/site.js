@@ -27,7 +27,7 @@
   // Tables: wrap in a focusable, labelled scroll region and add a swipe hint on small screens
   var tables = document.querySelectorAll("table.compare");
   Array.prototype.forEach.call(tables, function (table, i) {
-    if (table.parentNode && table.parentNode.classList && table.parentNode.classList.contains("table-scroll")) return;
+    if (table.closest && table.closest(".table-scroll")) return;
     var wrap = document.createElement("div");
     wrap.className = "table-scroll";
     wrap.setAttribute("role", "region");
